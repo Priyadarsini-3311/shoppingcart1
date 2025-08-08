@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/shoppingcart1/static/css/main.1c6cc986.css",
+    "main.js": "/shoppingcart1/static/js/main.be964912.js",
+    "static/js/453.b1fa380c.chunk.js": "/shoppingcart1/static/js/453.b1fa380c.chunk.js",
+    "index.html": "/shoppingcart1/index.html",
+    "main.1c6cc986.css.map": "/shoppingcart1/static/css/main.1c6cc986.css.map",
+    "main.be964912.js.map": "/shoppingcart1/static/js/main.be964912.js.map",
+    "453.b1fa380c.chunk.js.map": "/shoppingcart1/static/js/453.b1fa380c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1c6cc986.css",
+    "static/js/main.be964912.js"
+  ]
+}
